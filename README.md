@@ -91,7 +91,7 @@ The detection model is a **3D Attention U-Net** trained on merged BraTS 2023 dat
 - `tumor_percentage` — tumor volume as % of the 128³ analysis space
 - `confidence` — mean sigmoid probability inside the tumor mask
 
-> **Model file**: `epoch_048.pt` is not included in this repository due to size. Set the `MODEL_PATH` environment variable to its location. Contact the team for access.
+> **Model file**: `epoch_048.pt` is not included in this repository due to size. Set the `MODEL_PATH` environment variable to its location. Contact the author for access.
 
 ---
 
