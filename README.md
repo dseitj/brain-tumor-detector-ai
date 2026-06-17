@@ -50,6 +50,13 @@ NeuraScan is a full-stack medical web application for AI-assisted brain tumor de
 
 ---
 
+## System Architecture
+
+![Architecture](assets/architecture.png)
+
+
+---
+
 ## AI Model
 
 The detection model is a **3D Attention U-Net** trained on merged BraTS 2023 datasets (glioma, meningioma, metastasis, and healthy controls).
